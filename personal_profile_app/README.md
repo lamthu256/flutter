@@ -25,13 +25,13 @@ It also has a **responsive layout**, making it look great on both mobile phones 
 ## ⚙️ Technical Requirements
 
 - **Widgets used:**
-    - `Column`, `ListTile`, `CircleAvatar`, `Card`
+  - `Column`, `ListTile`, `CircleAvatar`, `Card`
 - **Features:**
-    - Responsive layout with `LayoutBuilder`
-    - Dark mode toggle using `Switch`
+  - Responsive layout with `LayoutBuilder`
+  - Dark mode toggle using `Switch`
 - **Optional extensions:**
-    - Add “Projects” or “About Me” sections
-    - Include a button to open email or portfolio links
+  - Add “Projects” or “About Me” sections
+  - Include a button to open email or portfolio links
 
 ## 💻 How to Run
 
