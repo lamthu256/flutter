@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "315495492581",
+    "project_id": "fir-login-bfd7c",
+    "storage_bucket": "fir-login-bfd7c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:315495492581:android:9092475a0353d788fb5d0c",
+        "android_client_info": {
+          "package_name": "com.example.firebase_login_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9t2TzkBws7hbnD0WfM0lXDCz1wmKRiTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
